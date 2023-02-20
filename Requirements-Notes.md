@@ -37,4 +37,6 @@
 ### words
 
 ## Requirement Attributes
-### words
+### *29148-2018 5.2.8* , Identification :
+### *29148-2018 5.2.8* , Stakeholder Priority :
+### *29148-2018 5.2.8* , Type :
