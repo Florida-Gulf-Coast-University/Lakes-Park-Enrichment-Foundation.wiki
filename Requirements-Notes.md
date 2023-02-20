@@ -2,10 +2,10 @@
 ### words
 
 ## Product and Process Requirements
-### words
+### A *product requirement* is "a need or constraint on the software to be developed" while a *process requirement* is "a constraint on the development of the software. An example of a *product requirement* would be a software verifying someone has the authorization to access another part of the system. An example of a *process requirement* would be specifying how a software should be developed.
 
 ## Functional and Nonfunctional Requirements
-### words
+### A *functional requirement* describes the functions a software executes or a finite set of test steps that can be written to validate the behavior of a software. These types of requirements are also referred to as *capabilities* or *features*. *Nonfunctional requirements* constrain the solution, further classified by whether they are performance, maintainability, safety, reliability, security, or interoperability, or any other types of software requirements.
 
 ## Requirements Construct
 ### 29148-2018 5.2.4 , Synopsis : Well-formed stakeholder, system, and system element requirements shall be developed and contribute to stakeholder's requirements. A well-formed requirements shall also be able to problem solve or address an objective, be measurably qualified, constraint bounded, be able to define the performance of a system, and be verifiable. 
