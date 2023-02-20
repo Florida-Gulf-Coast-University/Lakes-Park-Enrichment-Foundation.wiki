@@ -1,5 +1,5 @@
 # General Requirement Statement Notes
-### words
+### A software requirement is "a property that must be exhibits by something in order to solve some problem in the real world." They shall be "verifiable as an individual feature as a functional requirement or at the system level as a nonfunctional requirement. 
 
 ## Product and Process Requirements
 ### A *product requirement* is "a need or constraint on the software to be developed" while a *process requirement* is "a constraint on the development of the software. An example of a *product requirement* would be a software verifying someone has the authorization to access another part of the system. An example of a *process requirement* would be specifying how a software should be developed.
