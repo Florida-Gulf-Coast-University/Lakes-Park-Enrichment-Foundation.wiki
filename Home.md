@@ -1,1 +1,1 @@
-Welcome to the Hodges-University wiki!
+Welcome to the Lakes-Park-Enrichment-Foundation's wiki!
